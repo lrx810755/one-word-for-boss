@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 
 # One word, 13 characters, within the 30 character limit.
+# Entry verified locally: entry.txt is exactly 13 bytes, no trailing newline.
 # Written with no trailing newline; deterministic, no network.
 LINE = "Meetingaholic"
 
